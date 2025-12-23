@@ -1,0 +1,153 @@
+body{
+    background-color: #fff;
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.header{
+    max-width: 92%;
+    width: 800px;
+    align-items: center;
+    margin: 100px auto;
+    display: flex;
+    gap: 350px;
+}
+.header-item{
+    a{
+        color: #000;
+    }
+}
+.taitle{
+    display: flex;
+    justify-content: space-between;
+}
+ul{
+    display: flex;
+    gap: 24px;
+    li{
+        list-style: none;
+    }
+    a{
+        text-decoration: none;
+    }
+}
+.instagram-logo{
+    width: 15px;
+}
+.mein-visual{
+    img{
+        max-width: 100%;
+    }
+    margin: 10px;
+}
+.about{
+    h2{
+        text-align: center;
+    }
+    margin: 100px;
+}
+.about-item{
+    margin: 50px auto;
+    max-width: 92%;
+    width: 800px;
+    p{
+        margin-top: 20px;
+    }
+    
+}
+.works{
+    text-align: center;
+    margin: 100px;
+}
+.works-content{
+    max-width: 92%;
+    width: 800px;
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 30px;
+    margin: 50px auto;
+}
+.works-item{
+    img{
+        max-width: 250px;
+        object-fit: cover;
+    }
+    
+}
+.news{
+    margin: 100px auto ;
+    max-width: 92%;
+    width: 800px;
+    h2{
+        padding: 0 0  50px;
+        border-bottom: 1px solid rgb(183, 183, 183);
+    }
+}
+.news-item{
+    margin: 0 auto;
+    display: flex;
+    border-bottom: 1px solid rgb(183, 183, 183);
+    gap: 10%;
+    width: 800px;
+    padding: 15px;
+    p{
+        font-size: 13px;
+    }
+}
+.contact-content{
+    width: 800px;
+    margin: 50px auto;
+}
+.contact-item{
+    display: flex;
+    gap: 50px;
+}
+footer{
+    text-align: center;
+    font-size: 10px;
+}
+.contact-content {
+    margin: 50px auto;
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    max-width: 92%;
+    width: 800px;
+}
+
+.contact-item {
+    margin-bottom: 5px;
+    
+}
+
+.contact-item{
+    p{
+    margin-bottom: 8px;
+    font-weight: 3px;
+    font-size: 15px;
+    }
+}
+
+.textbox, textarea {
+    padding: 10px;
+    font-size: 1.1rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    width: 650px;
+
+}
+.button {
+    text-align: center;
+    margin-top: 30px;
+}
+.button-item {
+    background-color: #262626;
+    color: #fff;
+    padding: 15px 70px;
+    font-size: 15px;
+    border: none;
+    cursor: pointer;
+    display: inline-block;
+}
